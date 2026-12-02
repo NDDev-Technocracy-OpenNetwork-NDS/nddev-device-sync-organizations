@@ -13,7 +13,7 @@ permissions: {}
 
 jobs:
   check:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@6bf36eb2f06db5cfee754b34f0fd3a0783f0dcb5 # v0.6.178
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@ce059f3ab4818c06a3edbfe1082eca7846cf5c17 # v0.6.183
     permissions:
       contents: read
     with:
@@ -24,5 +24,5 @@ jobs:
       rust-version: 1.100.0
       rust-components: clippy,rustfmt
       rust-targets: wasm32-unknown-unknown
-      tools: cargo-nextest@0.9.151,cargo-shear@1.14.0
+      tools: cargo-nextest@0.9.152,cargo-shear@1.14.1
       tool-assets: .github/ci-tools.json
